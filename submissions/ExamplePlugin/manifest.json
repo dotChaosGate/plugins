@@ -1,0 +1,10 @@
+{
+  "InternalName": "ExamplePlugin",
+  "Repository": "https://github.com/dotChaosGate/ChaosGate",
+  "Commit": "d0b8288b7e72dbb47da3c9c60a4960907430deb3",
+  "Project": "examples/ExamplePlugin/ExamplePlugin.csproj",
+  "Owners": [
+    "github-account"
+  ],
+  "Changelog": "1.0.0: first version."
+}
