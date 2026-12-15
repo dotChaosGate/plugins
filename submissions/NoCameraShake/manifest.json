@@ -1,0 +1,10 @@
+{
+  "InternalName": "NoCameraShake",
+  "Repository": "https://github.com/edelarrow/ChaosGate-Plugins",
+  "Commit": "023d3df8ce59f7c8ea34afc8eeccab0e10f55fdb",
+  "Project": "No-Camera-Shake/source/NoCameraShake/NoCameraShake.csproj",
+  "Owners": [
+    "edelarrow"
+  ],
+  "Changelog": "1.0.0: first version."
+}
