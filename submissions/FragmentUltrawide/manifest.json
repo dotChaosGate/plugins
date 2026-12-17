@@ -1,10 +1,10 @@
 {
   "InternalName": "FragmentUltrawide",
   "Repository": "https://github.com/HaseoSora/ChaosGate",
-  "Commit": "85ef5cc902a662556952f625789cbbfa9fd79ed1",
+  "Commit": "2f8aeaf7e0a18f303a1730a3294eff0eb7baaaba",
   "Project": "examples/FragmentUltrawide/FragmentUltrawide.csproj",
   "Owners": [
     "HaseoSora"
   ],
-  "Changelog": "0.2.0 — Adds a 21:9 aspect ratio with an edge HUD and clickable chat in Vulkan and DX12."
+  "Changelog": "0.3.0: 21:9 aspect ratio with an edge HUD and clickable chat in Vulkan and DX12. Needs ChaosGate 0.8.35 (API level 22)."
 }
