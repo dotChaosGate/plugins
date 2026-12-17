@@ -6,5 +6,5 @@
   "Owners": [
     "HaseoSora"
   ],
-  "Changelog": "0.3.0: 21:9 aspect ratio with an edge HUD and clickable chat in Vulkan and DX12. Needs ChaosGate 0.8.35 (API level 22)."
+  "Changelog": "0.3.0: ultrawide support with the HUD at the edges and clickable chat in Vulkan and DX12. Needs ChaosGate 0.8.35 (API level 22)."
 }
