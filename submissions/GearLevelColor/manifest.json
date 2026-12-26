@@ -1,0 +1,10 @@
+{
+  "InternalName": "GearLevelColor",
+  "Repository": "https://github.com/Iziksquirel/GearLevelColor",
+  "Commit": "1e8f77d83c4ade939d2ce442abec465f79d88f9f",
+  "Project": "GearLevelColor/GearLevelColor.csproj",
+  "Owners": [
+    "Iziksquirel"
+  ],
+  "Changelog": "1.0.0: first version."
+}
