@@ -1,0 +1,10 @@
+{
+  "InternalName": "SkillVoiceCallouts",
+  "Repository": "https://github.com/HaseoSora/ChaosGate",
+  "Commit": "2a9c9a8ef934e8006665a70c878b7de4e047db1a",
+  "Project": "examples/SkillVoiceCallouts/SkillVoiceCallouts.csproj",
+  "Owners": [
+    "HaseoSora"
+  ],
+  "Changelog": "1.0.0: English and Japanese skill and spell callouts, class-filtered personal voices with preview and volume, optional other-player voices with class/gender defaults for 41 standard character types, lossless FLAC voice archive support, and one-shot session capture. Voice archive required separately."
+}
