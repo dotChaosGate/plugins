@@ -18,11 +18,12 @@ Plugins for [ChaosGate](https://github.com/dotChaosGate/ChaosGate). They are sig
 | No Camera Shake | Stops the camera from shaking. | [edelarrow](https://github.com/edelarrow/ChaosGate-Plugins) |
 | Party Chat Bubbles | Party chat in speech bubbles, like area chat. | [Izik](https://github.com/Iziksquirel/PartyBubbles) |
 | Ping | Shows your ping to the game server. | ChaosGate |
+| Skill Voice Callouts | English and Japanese voices for skills and spells. The voice pack is a separate 328 MB download. | [HaseoSora](https://github.com/HaseoSora/Skill-Voice-Callouts) |
 | Texture Packs | Loads HD texture packs. | ChaosGate |
 
 Downloads are on the [Plugins release](https://github.com/dotChaosGate/plugins/releases/tag/plugins).
 
-Report plugin problems in [Issues](https://github.com/dotChaosGate/plugins/issues).
+Report problems with ChaosGate plugins in [Issues](https://github.com/dotChaosGate/plugins/issues). For a plugin by someone else, ask its author, linked in the table.
 
 ## Submitting a plugin
 
