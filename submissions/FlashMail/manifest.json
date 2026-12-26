@@ -1,0 +1,10 @@
+{
+  "InternalName": "FlashMail",
+  "Repository": "https://github.com/Iziksquirel/FlashMail",
+  "Commit": "e5414a3e211cadccd181b961640506345aad17f3",
+  "Project": "FlashMail/FlashMail.csproj",
+  "Owners": [
+    "Iziksquirel"
+  ],
+  "Changelog": "1.2.0: first public version."
+}
