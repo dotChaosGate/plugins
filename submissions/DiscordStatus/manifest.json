@@ -1,10 +1,10 @@
 {
   "InternalName": "DiscordStatus",
   "Repository": "https://github.com/Iziksquirel/DiscordStatus",
-  "Commit": "ebc5007eeae4c65d581fce347715d8f68fe9e543",
+  "Commit": "ee7d2796835694dc2ae41b624a8306f3487c7cf5",
   "Project": "DiscordStatus/DiscordStatus.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.0: first public version."
+  "Changelog": "1.1.1: first public version."
 }
