@@ -8,6 +8,8 @@ Plugins from other authors are built from their own public repository, reviewed,
 - The source is public on GitHub and builds with the .NET 8 SDK against `ChaosGate.Framework.dll`.
 - `InternalName` is not used by another plugin in the list.
 - `Author` in `plugin.json` is the name you want shown.
+- You have tested the plugin in game yourself.
+- If you used AI to write it, say so in the pull request.
 
 ## Pull request
 
