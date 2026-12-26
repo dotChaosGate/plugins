@@ -1,0 +1,10 @@
+{
+  "InternalName": "PartyBubbles",
+  "Repository": "https://github.com/Iziksquirel/PartyBubbles",
+  "Commit": "153163f60bcb29b1f5a750898fbcdec2ae10d839",
+  "Project": "PartyBubbles/PartyBubbles.csproj",
+  "Owners": [
+    "Iziksquirel"
+  ],
+  "Changelog": "1.0.0: first version."
+}
