@@ -1,7 +1,7 @@
 {
   "InternalName": "ExamplePlugin",
   "Repository": "https://github.com/dotChaosGate/ChaosGate",
-  "Commit": "d0b8288b7e72dbb47da3c9c60a4960907430deb3",
+  "Commit": "1f130ba9c294294affb86aad9e24244d239a75a4",
   "Project": "examples/ExamplePlugin/ExamplePlugin.csproj",
   "Owners": [
     "github-account"
