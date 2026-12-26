@@ -1,0 +1,10 @@
+{
+  "InternalName": "NotificationSounds",
+  "Repository": "https://github.com/Iziksquirel/NotificationSounds",
+  "Commit": "cdf34bfb7513d345f054c4e39c355bb990c0c044",
+  "Project": "NotificationSounds/NotificationSounds.csproj",
+  "Owners": [
+    "Iziksquirel"
+  ],
+  "Changelog": "1.2.0: first public version."
+}
