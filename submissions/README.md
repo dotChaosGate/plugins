@@ -28,6 +28,6 @@ For an update, change `Commit` and `Changelog` in the same file. The version in 
 
 ## Review
 
-The code at that commit is read in full, built from that commit and started in game. We may ask for changes in the pull request. Once merged, the plugin is signed and published with the next plugin release.
+The code at that commit is read in full, built and tested. We may ask for changes in the pull request. Once merged, the plugin is signed and published with the next plugin release.
 
 A published plugin can be revoked if a later version breaks the rules or the game.
