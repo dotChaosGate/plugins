@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "98afe4e62b104146e66a2b80c3ede3ba35626bbb",
+  "Commit": "44b6186a65cd52fb845f4110a62332389ea7f2bf",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.12: in Δ Mac Anu the stars stay out during the game's own New Year's fireworks."
+  "Changelog": "1.1.13: softer light around the windows of Σ Fort Ouph. In Δ Mac Anu only this addon's snow falls now, without the game's own on top of it, and two windows by the Chaos Gate stay dark."
 }
